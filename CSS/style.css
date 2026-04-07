@@ -1,0 +1,518 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+header{
+    margin: 0; 
+    width: 100%;
+    height: 90px;
+    background-color: white;
+    color: green;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+a{
+    text-decoration: none;
+    font-style: italic;
+}
+
+ul{
+    list-style-type: none;
+}
+.s{
+    background-color:crimson;
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    box-shadow: 2px 6px 9px black;
+    border-radius: 5px;
+    
+    
+}
+.s .nav-close{
+    color: blueviolet;
+    cursor: pointer;
+}
+.s .nav-toggle{
+    color: blueviolet;
+    display: none;
+    cursor: pointer;
+}
+
+.s-1{
+    color:violet;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.s-bar{
+    color:black;
+    display: flex;
+    gap: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    transition: 3s;
+}
+.swiper{
+    width: 100%;
+    height: 100%;
+}
+.swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+.swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 10%;
+      object-fit: cover;
+}
+.Hello{
+        text-align: center;
+        letter-spacing: 5px;
+        font-size: 2rem;
+        font-style: italic;
+}
+h1{
+        color:violet;
+           
+}
+h1:hover{
+        color: green;
+        text-shadow: 3px 7px 15px blue;
+}
+.kk{
+        color:chartreuse;
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: 'Times New Roman', Times, serif;
+}
+    
+/* product section */
+#product{
+        h4{
+            text-align: center;
+            font-size: 2rem;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+            color: aqua;
+            text-shadow: 5px 3px 9px green;
+            transition: 10s;
+        }
+        h4:hover{
+        color: darkblue;
+        letter-spacing: 20px;}
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px 10px ;
+}
+.card{
+    background: white;
+    background-color:aqua;
+    color: black;
+    margin: 10px;
+    border: 5px solid black;
+    border-radius: 15px;
+
+}
+.text{
+    padding: 10px;
+}
+img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/*categories section*/
+#categories{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    /* margin: 90px;
+    padding: 0 5px; */
+}
+.k{
+    color: black;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 5px 7px green;
+    letter-spacing: 15px;
+    transition: 10s;
+  
+}
+.k:hover{
+  color: blue;
+  letter-spacing: 50px;
+   
+}
+.L{
+    color: chartreuse;
+    text-align: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+  
+}
+.hh{
+    width:100%;
+    align-items: center;
+    justify-content:space-between;
+    border: 5px double black;
+    border-radius: 5px;
+    gap: 5px;
+}
+
+img{
+    width: 100%;
+
+}
+.Y{ background: gray;
+    background-color:skyblue;
+    color:black;
+    font-weight: bold;
+    width: 100%;
+    height: 111px; 
+    padding: 10px;
+}
+
+/* service section */
+.services{
+    text-align: center;
+    padding: 20px 25px;
+}
+h6{
+    font-size:2rem;
+    margin-bottom: 30px;
+    color: blue;
+}
+.service-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.service-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 2px 4px 10px blue;
+}
+.service-card h5{
+    margin: 15px 0 10px;
+    color: red;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+.service-card p{
+    font-size: 18px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.service-card:hover{
+    box-shadow: 0 8px 15px green;
+}
+/* contact section */
+.contact{
+    text-align: center;
+    padding:  40px;
+    background: white;
+    font-size: 20px;
+}
+.contact h2{
+    margin-bottom: 20px;
+    color: crimson;
+}
+.contact form{
+    max-width: 1000px;
+    margin: auto;
+}
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 20px;
+    margin: 10px 0;
+    border: 3px solid grey;
+    border-radius: 5px;
+}
+.contact button{
+    padding: 10px 20px;
+    background:orange;
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+}
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.s-bar .nav-close {
+    display: none;
+}
+@media(max-width:768px){
+    .s-bar .nav-close {
+        display: block;
+    }
+
+    body{
+        background: yellow;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        top: 0;
+        gap: 20px 0;
+        z-index: 100;
+        transition: .3s;
+       
+       
+    }
+    .s-bar{
+        flex-direction: column;
+        background-color: white;
+        width: 100%;
+        position: absolute;
+        align-items: center;
+        left: 0;
+        top: -100%;
+        padding: 50px 0;
+        gap: 20px 0;
+        z-index: 1000;
+
+    }
+    .s{
+        font-size: 16px;
+    }
+    .s-1{
+        font-size: 16px;
+    }
+    .hello{
+        font-size: small;
+        font-style: normal;
+        letter-spacing: normal;
+    }
+    .hello h1{
+        font-size: 16px;
+    }
+    #product h4{
+        font-size: 16px;
+    }
+    .h4{
+        font-size: small;
+    }
+    .kk{
+        color: black;
+        font-size: 16px;
+    }
+    p{
+        font-size: 16px;
+    }
+    h1{
+        font-size: 16px;
+    }
+    .L{
+        color: black;
+        font-weight: bold;
+    }
+    .hh{ 
+        background-color: gray;
+        color: white;
+    }
+    .Y{
+        background-color: green;
+        color: black;
+    }
+
+    .active{
+        top: 0;
+    }
+
+    .s .nav-toggle{
+        display: block;
+    }
+    
+    .s .nav-close{
+        top: 20px;
+        right: 20px;
+        position: absolute;
+    }
+    #categories{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;  
+    }
+    .k{
+        font-size: small;
+        letter-spacing: normal;
+        transition: 10s;
+    }
+    .L{
+        font-size: small;
+    }
+    #product{padding: 5px;}
+    .card{
+        width: 50%;  
+    }
+    img{
+        width: 100%;
+    }
+    h4{
+        font-size: 16px;
+        transition: 5s;
+    }
+    h4:hover{
+        letter-spacing: 3px;
+    }
+    .service-container{grid-template-columns: 1fr;}
+    .contact form{padding: 40px;}
+}
+@media(max-width:400px){
+    body{
+        background-color: blue;
+        width: 100%; 
+        flex-direction: column; 
+        align-items: center;
+        position: relative; 
+        top: 0; 
+        gap: 20px 0;
+        z-index: 100;
+        transition: .3s;
+       
+        font-size: 16px;
+       
+    }
+    .s-bar{
+        flex-direction: column;
+        background-color: blue;
+        color: white;
+        width: 100%;
+        position: absolute;
+        align-items: center;
+        left: 0;
+        top: -100%;
+        gap: 20px 0;
+        z-index: 1000;
+        padding: 20px 0; 
+        
+    }
+    .s{
+        font-size:16px;
+        background-color: aqua;
+    }
+    .s-1{
+        font-size: 16px;
+        color: green;
+    }
+    .hello h1{
+        font-size: 16px;
+        color: white;   
+    }
+    #product h4{
+        font-size: 16px;
+    }
+    .kk{
+        font-size: 16px;
+    }
+    p{
+        font-size: 16px;
+    }
+    h1{
+        font-size: 16px;
+        color:aqua;
+    }
+    h1:hover{
+        color: black;
+    }
+    .hh{
+        background: gray;
+        color: white;
+    }
+    .Y{
+        background-color: crimson;
+        color: white;
+    }
+    .card{
+        background: gray;
+        background-color: crimson;
+        color: white;
+        font-size: small;
+    }
+    .active{
+        top: 0;
+    }
+    .s .nav-toggle{
+        display:block ;
+    }
+    .s .nav-close{
+        position: absolute;
+        top:20px;
+        
+        right: 20px;
+    }
+    
+     #product{padding: 5px 5px;}
+     h4{
+        font-size: small;
+        transition: 5s;
+     }
+     h4:hover{
+        letter-spacing: 3px;
+     }
+    .card{
+        width: 70%;
+    }
+    img{
+        width: 100%;
+    }
+    #categories{
+        display: grid;
+        grid-template-columns:1fr;
+        gap: 10px;
+        margin: 40px;
+       
+    }
+    .Y{
+        color: black;
+        font-size: small;
+        background-color: aqua;
+    }
+     .k{
+        font-size: small;
+        letter-spacing: normal;
+        transition: 5s;
+        color: white;
+    }
+    .L{
+        font-size: small;
+        color: white;
+    }
+     h6{
+        color: gold;
+        margin-bottom: 30px;
+    }
+   
+    .service-container{
+        grid-template-columns: 1fr;}
+        .contact form{  padding: 20px; }
+    
+    }
+    
